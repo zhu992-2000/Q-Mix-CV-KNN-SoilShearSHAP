@@ -1,3 +1,0 @@
-# Kept for compatibility. The main requirements.txt already includes all
-# packages needed by the available figure scripts.
--r requirements.txt
