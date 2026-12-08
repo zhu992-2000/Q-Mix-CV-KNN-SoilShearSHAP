@@ -1,21 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated paper."
-title: "Q-Mix-CV: local Mixup augmentation and leakage-controlled validation for coarse-grained soil shear-strength prediction"
-type: software
-authors:
-  - family-names: Zhu
-    given-names: Yabo
-  - family-names: Yi
-    given-names: Xiaoyu
-    email: yixiaoyu@cdut.edu.cn
-  - family-names: Feng
-    given-names: Wenkai
-  - family-names: Zhou
-    given-names: Yongjian
-  - family-names: Zhong
-    given-names: Xiaofei
-  - family-names: Zhao
-    given-names: Jiachen
-version: 0.1.0
-date-released: 2026-08-24
+message: "If you use this code, please cite the accompanying manuscript."
+title: "Q-Mix-CV: KNN-constrained local Mixup for shear-strength prediction of coarse-grained soils"
+version: 1.0.0
+date-released: 2026-12-08
 license: MIT
+preferred-citation:
+  type: article
+  title: "Interpretable prediction of shear strength parameters in coarse-grained soils using local Mixup augmentation and leakage-controlled cross-validation"
+  journal: "Computers & Geosciences"
+  year: 2026
+  note: "Manuscript under review"

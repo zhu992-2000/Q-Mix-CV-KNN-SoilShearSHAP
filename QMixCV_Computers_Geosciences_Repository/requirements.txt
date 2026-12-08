@@ -1,10 +1,5 @@
-# Environment for the complete public repository workflow
-numpy==1.26.4
-pandas==2.3.2
-scikit-learn==1.2.2
-scipy==1.13.1
-tensorflow==2.15.0
-matplotlib>=3.7,<4
-shap>=0.45,<0.50
-openpyxl>=3.1,<4
-xlrd>=2.0,<3
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+scikit-learn>=1.2
+openpyxl>=3.1
